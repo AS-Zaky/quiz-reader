@@ -1,0 +1,7 @@
+mss
+pillow
+keyboard
+openai
+python-dotenv
+rapidocr-onnxruntime
+numpy
